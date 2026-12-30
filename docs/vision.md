@@ -125,3 +125,33 @@ If the player closes the app, the human should continue living. If the player ma
 
 **Pet Human is about the relationship that forms when you care about someone you cannot control.**
 \n## 13. Gameplay loops\n\nThe macro loop is: **observe the human's life → interact or offer influence → the human makes their own decisions → life progresses → discover what happened → adapt to the developing relationship.** The player returns to this loop over many in-game days, not to complete a fixed sequence of tasks.\n\nSix smaller loops support it:\n\n1. **Daily interaction:** check in, read the human's state through behaviour and presentation, talk or make a suggestion, then see how they respond.\n2. **Needs and lifestyle:** a need or desire motivates the human to choose an activity, pursue an opportunity, and experience an outcome that changes their state or preferences.\n3. **Relationship:** an interaction is interpreted, remembered, and reflected in trust, affection, resentment, respect, or perceived pressure; that history shapes later interactions.\n4. **Discovery:** the human visits a place, meets someone, or encounters an opportunity; the player later discovers the event and any new possibilities it creates.\n5. **Personalisation:** the player learns the human's preferences and can shape their environment or offer relevant possessions; the human remains free to appreciate, ignore, or dislike them.\n6. **Awareness and consequences:** unusual or intrusive interventions may be interpreted as evidence of an outside observer, building suspicion and potentially triggering the Men in Black containment outcome.\n\nThese loops must be connected through shared simulation state, events, and memories. For example, a gift belongs to the personalisation loop, but the human's interpretation of it can affect the relationship loop; repeated unexplained object changes can also contribute to awareness.\n\n### Different timescales\n\nThe loops should not all demand attention at the same rate:\n- Daily interaction can happen over minutes.\n- Needs and lifestyle unfold over hours.\n- Relationships develop over days and weeks.\n- Discovery is irregular and driven by opportunities and events.\n- Personalisation is gradual and preference-led.\n- Awareness accumulates from evidence over time, with potentially sudden consequences at critical thresholds.\n\nThis variation in pacing should make the simulation feel like a life rather than a sequence of repetitive tasks. The player should have meaningful things to notice and respond to, but should not be required to supervise every activity.\n\n### Design guardrails\n\n- No loop should turn the human into a task list or a resource to optimise.\n- The human's needs and activities continue without player intervention.\n- Player suggestions compete with the human's own priorities; they are never guaranteed commands.\n- Personalisation purchases must not buy affection, trust, obedience, or protection from consequences.\n- Spending money is not itself an awareness trigger. Awareness should respond to the nature and pattern of intrusive or inexplicable interventions, not ordinary purchases such as clothing or furniture.\n- The loops should produce emergent stories through their interactions, rather than rely on disconnected random events.\n
+
+## 14. Time-sensitive story events
+
+A significant event may create a limited opportunity for the player to become involved before the human reaches or acts on a decision. This adds a narrative loop alongside passive discovery: **discover → intervene → influence → witness the outcome → remember**. If the player arrives too late, the alternate path is **discover → learn what happened**.
+
+Examples include a human considering leaving a job, deciding how to handle a disagreement, weighing a move, or responding to a change in a friendship. The player might ask questions, listen, offer advice, or make a suggestion. The human evaluates that input against their own intentions, personality, memories, relationships, and circumstances. They may accept it, partly consider it, reject it, or reach a different conclusion.
+
+The event should have a believable timeline. Some situations remain open for a while; others resolve quickly or are private and never offer direct intervention. The player is not entitled to intervene in every part of the human's life.
+
+### Notifications and missed events
+
+Notifications should be reserved for significant developments where an update is useful. They should create a genuine narrative question without exaggerating danger or implying that the human is waiting for the player. The player can control notification categories and frequency.
+
+If the player does not respond before the event resolves, the simulation proceeds normally. On return, the player receives a retrospective report based on what the human experienced and is willing or able to share. The report need not reveal every detail. Missing an event should not automatically cause resentment, relationship loss, or a worse outcome; any such consequence must arise naturally from the event and the human's interpretation, not from an engagement timer.
+
+### Event categories
+
+- **Personal decisions:** the player may talk through options or offer advice.
+- **Social situations:** the player may influence how the human approaches a disagreement or relationship, without deciding another person's response.
+- **Major life changes:** the player may offer perspective during consequential choices, while the human remains responsible for the decision.
+
+### Design rules
+
+- Player intervention is influence, never a guaranteed command.
+- The human can proceed, change their mind, delay, or reject advice for understandable reasons.
+- The event must resolve consistently whether the app is open or closed.
+- A notification must reflect a real simulation event and its actual state; never invent an emergency to pull the player back.
+- No event should require the player to be constantly available. Windows should be paced around the fictional situation, not designed as punitive real-world deadlines.
+- Outcomes and conversations can create episodic memories and affect relationships, confidence, plans, and future decisions.
+- The human may later refer to the player's involvement—or lack of involvement—according to their own interpretation, but absence alone is not a reason to punish the player.
