@@ -242,3 +242,24 @@ The event's resolution must be authoritative and idempotent: reopening the app o
 ### Catch-up and reports
 
 When offline progression reaches an event's resolution point, the simulation resolves it chronologically without waiting for the player. On return, a report can summarise what happened, what the human decided, and any consequences. The report should distinguish known facts from the human's interpretation and should respect that the human may not share everything.
+
+
+## 13. Interior spaces and persistent homes
+
+The initial world presentation is interior-focused. The first location is the human's home, with additional indoor destinations introduced as the simulation needs them: cafés, workplaces, friends' homes, and selected social venues. A fully explorable outdoor world is not required for the initial experience. The neighbourhood can be represented through abstract locations, maps, schedules, and transitions between interiors.
+
+### The home as character expression
+
+A home is persistent character state, not a disposable scene. It can contain room layouts, furniture, appliances, decorations, photographs, souvenirs, and everyday possessions. The human may independently:
+- rearrange or replace furniture;
+- leave objects in plausible places as part of daily routines;
+- acquire useful or personally meaningful possessions;
+- display photographs and souvenirs from experiences;
+- develop and express decorating preferences;
+- alter a room as their circumstances, interests, or relationships change.
+
+Player personalisation is an offer of influence. The human may appreciate a gift or change, ignore it, move it, or dislike it. The simulation should record meaningful environmental changes as events and, where appropriate, memories. A home should gradually communicate who lives there.
+
+### Reusable interior locations
+
+Interior locations should use reusable room, furniture, fixture, and prop systems. Reuse should reduce production cost without making every space feel identical. Important homes and venues need distinct layouts, lighting, objects, and signs of use. Location affordances should connect to simulation actions: a kitchen supports cooking, a living room supports relaxing or hosting, and a workplace supports occupation-specific activities.
