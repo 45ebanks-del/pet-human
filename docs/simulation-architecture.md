@@ -211,3 +211,55 @@ A location model may describe its stable identity, room graph, available interac
 The human's home should be a persistent environment. Character decisions can change its arrangement and contents over time. Environmental changes may reflect routines, preferences, memories, relationships, or life events. The presentation client renders that authoritative state using modular room, furniture, lighting, material, and prop assets.
 
 The initial visual prototype should avoid a seamless outdoor world. A small set of high-quality interiors with controlled transitions is sufficient to test character presence, social interactions, and the sense of a life unfolding across locations. This permits focused optimisation of lighting, materials, geometry, animation, memory use, and thermal performance on target iPhones.
+
+
+## 14. Object affordance and modifier system
+
+Add an object system between world state and action evaluation. It exposes the actions currently supported by objects, validates whether an interaction is possible, resolves its effects, and emits structured events for other simulation systems.
+
+Conceptual flow:
+
+Object state + location context + character state
+→ available affordances
+→ candidate actions in the character decision engine
+→ utility scoring and selection
+→ interaction validation
+→ object and character state updates
+→ structured event
+→ observer interpretation, memory, relationship, and presentation updates
+
+### Object model
+
+An object should have a stable ID, type, location/placement, current state, and data-driven affordances. Object-specific state may include occupancy, condition, cleanliness, temperature, contents, quantity, ownership, and personal associations. Keep stable simulation properties separate from engine-specific mesh, material, animation, and physics data.
+
+### Affordance definitions
+
+An affordance describes:
+- action identifier and eligible object types;
+- preconditions and availability constraints;
+- required participants, tools, or object slots;
+- expected duration and interruption rules;
+- possible state modifiers and their duration;
+- object-state transitions;
+- events emitted on start, completion, interruption, or failure.
+
+Modifiers should be composable and contextual. They may change needs, emotional state, short-term desires, action utility, or social opportunities. Character preferences, traits, current state, and circumstances can scale or reinterpret an effect. Use explicit bounds, decay, and stacking policies to prevent runaway values.
+
+### Observation and event processing
+
+Object interactions produce structured world events. Characters within a suitable perception context may observe them and independently interpret their significance. Observing another person drink could increase interest or desire; seeing someone use a valued possession could affect social interpretation. Do not apply the actor's direct effects to observers.
+
+The event should identify the actor, object, affordance, participants, location, timing, outcome, and relevant visibility/perception context. Memory, relationship, and emotion systems consume the event according to each character's perspective.
+
+### Consistency and testing
+
+Object availability and state transitions must be resolved by the authoritative simulation. Two characters must not occupy a single-seat chair simultaneously, and a consumed or moved object must not remain available at its previous location. Interaction resolution should be deterministic under the simulation seed and safe during save/load and offline catch-up.
+
+Test at minimum:
+- an affordance is offered only when its preconditions are met;
+- direct interaction changes the actor's state and object state correctly;
+- modifiers vary appropriately with preferences and context;
+- observers can notice and interpret an interaction without receiving direct effects;
+- object contention is resolved consistently;
+- interrupted interactions leave valid object and character state;
+- emitted events can update memories and relationships without duplicate application.
