@@ -143,3 +143,19 @@ The visual proof should be explicitly interior-focused. Build one polished, live
 - intimate camera framing and natural transitions between activities.
 
 Once the apartment is convincing, add a small number of distinct indoor destinations—such as a café, workplace, or friend's home—to prove that the location system can support variety without requiring a seamless open world. Treat realistic life-simulation games such as inZOI as a quality reference, not an instruction to reproduce their art direction or scope.
+
+
+## Milestone 8 — Object affordances and emergent room interactions
+
+Build the first shared-room experiment around objects as active simulation systems.
+
+- Define stable, data-driven object types and reusable affordance definitions.
+- Implement direct interactions such as sitting, relaxing, preparing a drink, drinking, picking up, placing, and offering.
+- Apply contextual modifiers to needs, comfort, mood, short-term desires, and action utility.
+- Model object state, including occupancy, contents, availability, and location.
+- Allow nearby characters to observe interactions and independently respond to them.
+- Emit structured interaction events for memory, relationship, and presentation systems.
+- Add validation for competing use of objects and interrupted interactions.
+- Provide an observer/debug view showing each character's state, candidate actions, decision scores, active affordances, object state, and recent events.
+
+**Exit condition:** several independently simulated characters can share a furnished room and produce coherent, non-scripted interaction chains. Objects create opportunities and influence state, but characters remain free to ignore, pursue, or interpret those opportunities differently.
