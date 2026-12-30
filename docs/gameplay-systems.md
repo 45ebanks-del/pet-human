@@ -1,4 +1,6 @@
-# Pet Human — Gameplay Systems
+# Pet Human / Alt-Ego — Gameplay Systems
+
+**Naming status:** Pet Human is the working title; Alt-Ego remains an alternative under consideration.
 
 This document describes the intended simulation systems and how they should interact. It is a design specification, not a claim that these systems have already been implemented.
 
@@ -176,6 +178,10 @@ The same elapsed interval and seed should produce reproducible results when the 
 The simulation must handle long absences without generating an unreasonable number of tiny events. It should support bounded catch-up, summarisation, and sensible rules for missed or stale events.
 
 ## 10. Dialogue and presentation
+
+Presentation is responsible for communicating the human's state through animation, gaze, posture, facial expression, environment, and dialogue. These are not merely cosmetic: they are essential signals through which the player learns to read and connect with the character.
+
+Facial and body animation should respond to authoritative simulation state and events. For example, a character's remembered experience, current mood, trust, and awareness can influence gaze, expression, distance, and gestures. Presentation must not invent underlying feelings or decisions that contradict simulation state.
 
 Dialogue is an expression layer. It communicates the character's current state, memories, opinions, and intentions.
 
