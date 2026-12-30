@@ -35,3 +35,4 @@ Visual fidelity is a core part of the experience, not a final polish pass. The h
 ## Guiding principle
 
 **The player should feel like they are getting to know a person, not operating a machine.**
+\n## Gameplay loop structure\n\nThe game has one overarching life-simulation loop supported by smaller, interlocking loops: daily interaction, needs and lifestyle, relationship development, discovery, personalisation, and awareness/consequences. These loops operate at different timescales and should reinforce one another rather than become separate checklists. See [Gameplay systems](docs/gameplay-systems.md) for the detailed breakdown.\n
