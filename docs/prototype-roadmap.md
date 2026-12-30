@@ -131,3 +131,15 @@ undefined
 
 **Exit condition:** the same story event produces a coherent outcome whether the player intervenes while it is open or returns after it has resolved; neither path makes the human's agency feel cosmetic.
 
+
+
+### Interior-first visual prototype refinement
+
+The visual proof should be explicitly interior-focused. Build one polished, lived-in apartment rather than a broad environment. Include a small number of rooms that support everyday routines, a persistent arrangement of furniture and possessions, and clear opportunities for the human to alter their surroundings over time. Use the apartment to test:
+- believable room scale, materials, lighting, and environmental detail;
+- a detailed human performing ordinary indoor activities;
+- interactions with furniture, appliances, and personal objects;
+- persistent changes to room layout and displayed possessions;
+- intimate camera framing and natural transitions between activities.
+
+Once the apartment is convincing, add a small number of distinct indoor destinations—such as a café, workplace, or friend's home—to prove that the location system can support variety without requiring a seamless open world. Treat realistic life-simulation games such as inZOI as a quality reference, not an instruction to reproduce their art direction or scope.
