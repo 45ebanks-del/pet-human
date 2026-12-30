@@ -118,3 +118,16 @@ These can be considered after the simulation demonstrates that the characters ar
 
 Build the underlying person and prove their visual presence in parallel. Simulation creates believable agency; presentation makes that person emotionally legible to the player. Neither should be used to disguise weaknesses in the other.
 undefined
+
+## Milestone 7 — Story events and intervention
+
+- Add a small set of meaningful story-event types with developing, open, and resolved states.
+- Add event-linked player input such as asking, listening, or offering a suggestion.
+- Ensure the human evaluates input through the normal decision system and can reject it.
+- Resolve events during offline catch-up without requiring the player to open the app.
+- Generate retrospective reports for events the player did not participate in.
+- Add notification eligibility rules for genuinely significant events, separate from event resolution.
+- Test that repeated catch-up or client retries cannot resolve an event twice.
+
+**Exit condition:** the same story event produces a coherent outcome whether the player intervenes while it is open or returns after it has resolved; neither path makes the human's agency feel cosmetic.
+
