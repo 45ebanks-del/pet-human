@@ -1,4 +1,6 @@
-# Pet Human
+# Pet Human / Alt-Ego
+
+**Working title:** Pet Human. **Alternative title under consideration:** Alt-Ego. The public title is not final; the repository name remains `pet-human` for now.
 
 Pet Human is a character-life simulation about caring for a person who has a life of their own.
 
@@ -17,7 +19,7 @@ The central challenge is to develop a meaningful relationship while respecting t
 
 ## Project status
 
-Early design and prototype stage. The first milestone is a headless Python simulation that can generate characters, simulate their lives, and produce inspectable activity logs. Graphics, mobile interfaces, online social features, and language-model dialogue are later layers.
+Early design and prototype stage. The simulation will be developed independently of the presentation layer, while a visual prototype is explored early because character presence and graphical fidelity are central to emotional connection. The current platform direction is iPhone-first, with Android compatibility kept in mind. Unreal Engine 5 is the leading engine candidate, subject to an iPhone performance and rendering prototype.
 
 ## Documentation
 
@@ -25,6 +27,10 @@ Early design and prototype stage. The first milestone is a headless Python simul
 - [Gameplay systems](docs/gameplay-systems.md)
 - [Simulation architecture](docs/simulation-architecture.md)
 - [Prototype roadmap](docs/prototype-roadmap.md)
+
+## Visual direction
+
+Visual fidelity is a core part of the experience, not a final polish pass. The human should feel present through expressive facial animation, natural eye contact, body language, believable movement, detailed materials, and a convincing living space. The target is emotional believability rather than polygon count alone.
 
 ## Guiding principle
 
