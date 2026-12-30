@@ -1,4 +1,6 @@
-# Pet Human — Vision and Intent
+# Pet Human / Alt-Ego — Vision and Intent
+
+> **Naming status:** Pet Human is the current working title. Alt-Ego is an alternative being considered; no final public title has been selected.
 
 ## 1. The premise
 
@@ -6,7 +8,7 @@ Pet Human is a life simulation built around an unusual relationship: the player 
 
 A character is generated with an individual appearance, personality, preferences, needs, habits, and potential. The player can observe their life, offer suggestions, influence circumstances, and build a relationship with them. The character remains an autonomous individual.
 
-The title is deliberately playful and slightly uncomfortable. It reverses the familiar pet-care relationship: the player may think they are looking after a human, but the human is not a passive object and may not share that interpretation.
+The working title, Pet Human, is deliberately playful and slightly uncomfortable. It reverses the familiar pet-care relationship: the player may think they are looking after a human, but the human is not a passive object and may not share that interpretation. Alt-Ego is an alternative title under consideration, bringing a more psychological emphasis to the human's separate identity and independent life. The title decision remains open.
 
 ## 2. What the player is trying to do
 
@@ -81,7 +83,25 @@ Players may observe interactions and receive activity summaries, but should not 
 
 The social system should create stories naturally: an unexpected friendship, a cancelled plan, a rumour, a disagreement, or two characters arranging to meet again.
 
-## 8. Tone
+## 8. Visual identity and presentation
+
+Visual fidelity is a core design pillar because the player's connection to the human depends partly on believing they are present and expressive. The visual target should prioritise human presence over technical spectacle:
+
+- expressive faces, subtle micro-expressions, natural blinking, and convincing eye movement;
+- readable gaze and eye contact, including moments when the human appears to look towards the player;
+- distinctive posture, gestures, fidgeting, gait, and animation transitions;
+- individualisable faces, hair, clothing, proportions, and personal style;
+- believable interiors, lighting, materials, personal belongings, and signs of everyday use.
+
+The first visual proof should be a single convincing human in a small, lived-in apartment. The game should scale visual quality to supported devices rather than assume every player has the newest hardware.
+
+## 9. Platform and engine direction
+
+The current product direction is iPhone-first, with Android compatibility considered in architecture and later validation. Unreal Engine 5 is the leading engine candidate because high-quality human rendering and animation are important to the experience. This is a direction to validate, not an irreversible engine commitment: a focused iPhone rendering and performance prototype should test character quality, thermal behaviour, memory use, battery impact, and device coverage before production.
+
+The simulation must remain independent of the game engine. The client presents and animates the human; it does not own their decisions, memories, relationships, or emotional state.
+
+## 10. Tone
 
 The tone should balance warmth, humour, curiosity, and occasional unease.
 
@@ -89,7 +109,7 @@ Most of the experience should be about getting to know an individual and followi
 
 The game should avoid making characters feel like disposable random-event generators. Even funny or unsettling events should emerge from understandable character state and history.
 
-## 9. What Pet Human is not
+## 11. What the game is not
 
 - It is not a conventional life simulator in which the player directly controls every action.
 - It is not a pet game where the character exists only to satisfy the owner.
@@ -97,7 +117,7 @@ The game should avoid making characters feel like disposable random-event genera
 - It is not intended to require continuous play or constant attention.
 - It is not intended to use an LLM as the authority for character state or decisions.
 
-## 10. Product principle
+## 12. Product principle
 
 The player should feel that the human has a life which exists independently of the player.
 
