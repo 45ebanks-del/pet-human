@@ -45,3 +45,8 @@ Significant events can create a temporary opportunity for the player to particip
 ## Interior-focused visual direction
 
 The current visual scope is **interiors only**. Rather than building a large open world, the project will concentrate graphical fidelity on detailed, characterful indoor spaces: the human's home, cafés, workplaces, friends' homes, and selected social venues. The first proof is one highly realised apartment and one convincing human. This is a scope and quality strategy, not a commitment to a particular final art style; inZOI is a useful visual reference for realistic character and interior presentation.
+
+
+## Object affordances and environmental modifiers
+
+Objects are active parts of the simulation, not decorative props. They expose contextual affordances (such as sitting, drinking, cooking, offering, or observing) that characters evaluate as possible actions. Interactions can modify needs, comfort, emotion, preferences, and social opportunities. Objects also have persistent state such as occupancy, condition, contents, ownership, and location. Characters may notice other people's interactions and develop desires or memories in response.
