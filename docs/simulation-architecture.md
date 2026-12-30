@@ -189,3 +189,14 @@ The following should remain outside the simulation core, even while separate pro
 - economy, monetisation, and live operations.
 
 The core should expose clean interfaces so these can be added without rewriting character logic.
+
+
+## 12. Story-event scheduling and player input
+
+The event scheduler must support story events that can remain open for a limited in-world period and then resolve independently of the client. The simulation—not push notification delivery—owns event state and deadlines. Notifications are presentation hints generated from eligible events; they are not the source of truth.
+
+When the player responds, the client submits an event identifier and a typed input (for example, a question, supportive response, or suggestion). The simulation validates that the event is still open and that the input is allowed, then records it as context for the character's decision process. If the event has already resolved, the input must not retroactively rewrite the outcome.
+
+During offline catch-up, the orchestrator processes event creation, intervention-window expiry, and resolution in chronological order. Event resolution must be idempotent and persist its outcome so retries or repeated app launches cannot resolve it twice. A retrospective report is derived from the authoritative event outcome and the character's perspective; it is not a second simulation of the event.
+
+A useful story-event record includes an ID, type, participants, timestamps, lifecycle state, context, current character intention, permitted intervention types, player input, interpretation, resolution, causal factors, and generated memory/relationship effects. Exact schemas should be versioned with the rest of the simulation data.
