@@ -263,3 +263,61 @@ Player personalisation is an offer of influence. The human may appreciate a gift
 ### Reusable interior locations
 
 Interior locations should use reusable room, furniture, fixture, and prop systems. Reuse should reduce production cost without making every space feel identical. Important homes and venues need distinct layouts, lighting, objects, and signs of use. Location affordances should connect to simulation actions: a kitchen supports cooking, a living room supports relaxing or hosting, and a workplace supports occupation-specific activities.
+
+
+## 14. Object affordances and state modifiers
+
+Objects are active participants in the simulation rather than passive scenery or animation triggers. Each object exposes a set of **affordances**: actions that are possible in the current context. Characters discover and evaluate those affordances through the normal decision system.
+
+Examples include sitting on a chair, relaxing on a sofa, preparing or drinking something, using an appliance, picking up an object, offering it to another person, or joining an activity already taking place. An affordance is an opportunity, not an instruction; the character's needs, preferences, personality, memories, relationships, current state, and social context determine whether they pursue it.
+
+### Interaction modifiers
+
+An interaction can apply contextual effects to character state. Sitting might reduce fatigue and increase comfort or relaxation. Drinking might reduce thirst and change enjoyment or energy depending on the drink and the character's preferences. The effects can vary by character and circumstances; avoid universal fixed outcomes where context matters.
+
+Modifiers may affect:
+- needs and physical condition;
+- mood, stress, comfort, and motivation;
+- short-term desires and action utility;
+- social opportunities and relationship context;
+- preferences, habits, and longer-term behaviour where an experience is significant.
+
+Effects should have appropriate magnitude, duration, and stacking rules. Temporary effects should decay or end when their cause ends. Persistent changes should be recorded only when meaningful, rather than turning every minor interaction into permanent state.
+
+### Object state
+
+Objects have their own persistent and contextual state. Depending on the object, this may include:
+- stable object ID and object type;
+- current location and transform/placement;
+- occupancy or availability;
+- condition, cleanliness, and temperature;
+- contents, quantity, or preparation state;
+- owner, user, or personal association;
+- affordances currently enabled or disabled.
+
+For example, a chair can become occupied; a mug can contain a particular drink, cool over time, be picked up, offered, emptied, or left behind. Object state constrains which actions are currently possible and must remain consistent when the simulation is saved or reloaded.
+
+### Observation and social propagation
+
+Characters can respond to objects and to what other characters do with them. Seeing someone drink may create interest or a desire for a drink; watching someone use an unfamiliar object may create curiosity; seeing a personal possession used without permission may cause discomfort or resentment. These are contextual interpretations, not automatic reactions.
+
+The simulation should distinguish:
+- **direct effects:** the character interacts with an object;
+- **observed effects:** the character notices another person's interaction;
+- **environmental effects:** room conditions or nearby objects influence state;
+- **social effects:** an object or interaction creates an opportunity to approach, offer, share, or cooperate;
+- **memory effects:** a meaningful object or use-event becomes associated with a person or experience.
+
+### Decision-making integration
+
+Objects contribute candidate actions and context to the existing decision engine. The object system should not independently command characters or bypass utility scoring. It supplies available affordances, constraints, and possible effects; the character decides whether an action is desirable.
+
+When an interaction occurs, emit a structured event containing the actor, object, affordance, participants, context, and outcome. Relevant observers can interpret that event, and memory and relationship systems can process it. This lets a simple chain emerge—for example, one character sits down and makes coffee, another notices the drink and approaches, the first offers it, and both remember the exchange—without scripting the sequence.
+
+### Design guardrails
+
+- Objects should create possibilities, not force behaviour.
+- Character-specific preferences and context should shape modifier strength and interpretation.
+- Object occupancy, contents, and availability must be authoritative to prevent contradictory interactions.
+- Avoid combinatorial hard-coding: define reusable affordances and effect rules that can be applied to many objects.
+- Presentation animations should reflect resolved simulation interactions; an animation alone must not silently mutate authoritative state.
