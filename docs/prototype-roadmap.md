@@ -117,3 +117,4 @@ These can be considered after the simulation demonstrates that the characters ar
 ## Development principle
 
 Build the underlying person and prove their visual presence in parallel. Simulation creates believable agency; presentation makes that person emotionally legible to the player. Neither should be used to disguise weaknesses in the other.
+undefined
