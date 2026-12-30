@@ -1,8 +1,10 @@
-# Pet Human — Simulation Architecture
+# Pet Human / Alt-Ego — Simulation Architecture
+
+**Naming status:** Pet Human is the working title; Alt-Ego remains an alternative under consideration.
 
 ## 1. Architecture goals
 
-The first implementation should be a headless Python simulation. It should be possible to generate characters, run them for many simulated days, inspect their decisions, and test system interactions without a graphics engine, mobile application, network service, or language model.
+The simulation core should be developed independently and remain testable without a graphics engine, mobile application, network service, or language model. A headless Python prototype remains useful for rapid experimentation, seeded simulations, and system tests. In parallel, a small visual proof should validate the human's appearance, facial animation, body language, and emotional presence on target iPhones.
 
 The architecture should support later presentation and online layers without making them dependencies of the simulation core.
 
@@ -165,9 +167,19 @@ Important tests include:
 - long absences are bounded and do not create runaway event counts;
 - dialogue or log generation cannot mutate authoritative state.
 
-## 10. Future extension points
+## 10. Game client and platform direction
 
-The following should remain outside the core until the simulation is proven:
+The current direction is an iPhone-first client, with Android compatibility kept possible through clean separation of platform-specific presentation and services. Unreal Engine 5 is the leading engine candidate, subject to a focused mobile rendering and performance prototype.
+
+The client is responsible for rendering the character and world, animation, camera behaviour, audio, UI, and player input. It consumes simulation state and events through a defined interface. It must not independently decide what the human thinks, feels, remembers, or does.
+
+The simulation should expose versioned state snapshots and event updates through an API boundary. The first local prototype can use an in-process adapter or lightweight local API; a production online architecture can later move authoritative simulation to backend services. Avoid coupling core simulation types to Unreal-specific classes or APIs.
+
+Mobile performance must be treated as a design constraint from the start: scalable rendering quality, level-of-detail, animation budgets, memory limits, thermal behaviour, battery use, and support for a defined range of iPhone models all need validation.
+
+## 11. Future extension points
+
+The following should remain outside the simulation core, even while separate prototypes are explored:
 - graphical character rendering;
 - mobile UI and notifications;
 - remote dialogue generation;
