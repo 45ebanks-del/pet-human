@@ -200,3 +200,14 @@ When the player responds, the client submits an event identifier and a typed inp
 During offline catch-up, the orchestrator processes event creation, intervention-window expiry, and resolution in chronological order. Event resolution must be idempotent and persist its outcome so retries or repeated app launches cannot resolve it twice. A retrospective report is derived from the authoritative event outcome and the character's perspective; it is not a second simulation of the event.
 
 A useful story-event record includes an ID, type, participants, timestamps, lifecycle state, context, current character intention, permitted intervention types, player input, interpretation, resolution, causal factors, and generated memory/relationship effects. Exact schemas should be versioned with the rest of the simulation data.
+
+
+## 13. Interior presentation and environment data
+
+The presentation layer should support an interior-first world. The simulation identifies a location and its meaningful state; the client loads and presents the corresponding room or venue. Keep location identity and simulation affordances independent of engine-specific scene assets.
+
+A location model may describe its stable identity, room graph, available interactions, owned or present objects, occupants, and persistent environmental changes. Furniture and props should have stable identifiers so that movement, acquisition, removal, or display changes can be persisted and represented consistently after reload. Only changes with gameplay or narrative significance need to become simulation events; transient rendering details remain client-side.
+
+The human's home should be a persistent environment. Character decisions can change its arrangement and contents over time. Environmental changes may reflect routines, preferences, memories, relationships, or life events. The presentation client renders that authoritative state using modular room, furniture, lighting, material, and prop assets.
+
+The initial visual prototype should avoid a seamless outdoor world. A small set of high-quality interiors with controlled transitions is sufficient to test character presence, social interactions, and the sense of a life unfolding across locations. This permits focused optimisation of lighting, materials, geometry, animation, memory use, and thermal performance on target iPhones.
