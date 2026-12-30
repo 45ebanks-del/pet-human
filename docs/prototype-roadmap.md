@@ -1,12 +1,21 @@
-# Pet Human — Prototype Roadmap
+# Pet Human / Alt-Ego — Prototype Roadmap
+
+**Naming status:** Pet Human is the working title; Alt-Ego remains an alternative under consideration.
 
 ## Objective
 
 Build a small, testable simulation that demonstrates the central promise of Pet Human: independently generated people make understandable decisions, remember experiences, develop relationships, and continue living as simulated time advances.
 
-The first prototype is not a visual game. It is a simulation laboratory.
+The first development phase has two complementary proofs: a simulation laboratory to validate autonomous behaviour, and a focused visual slice to validate the emotional connection created by the human's appearance and presence.
 
 ## Milestone 0 — Project foundation
+
+- Keep the simulation core independent of any game engine.
+- Record the current platform direction as iPhone-first, with Android compatibility considered in architecture.
+- Evaluate Unreal Engine 5 as the leading engine candidate through a small mobile rendering test.
+- Define a target iPhone device range before committing to production rendering settings.
+
+**Exit condition:** the project has a reproducible simulation foundation and an evidence-based decision on the initial mobile rendering approach.
 
 - Establish a Python 3.11+ package.
 - Add pytest and project configuration.
@@ -59,7 +68,22 @@ The first prototype is not a visual game. It is a simulation laboratory.
 
 **Exit condition:** characters respond differently to the same unusual events, and awareness escalation is traceable to accumulated evidence.
 
-## Milestone 5 — Simulation experiments
+## Milestone 5 — Visual proof of presence
+
+Build a small Unreal Engine prototype, if the engine evaluation supports the target devices:
+
+- one detailed, rigged human character;
+- expressive facial states, eye movement, blinking, and gaze;
+- natural idle behaviour, gestures, and movement transitions;
+- one small, convincingly lived-in apartment;
+- a camera and observation model that supports the game's unusual player-character relationship;
+- a simple interface that displays simulation-driven activity and state.
+
+Test visual quality, frame pacing, memory use, thermal behaviour, and battery impact across the intended iPhone range. The prototype should establish a scalable visual target rather than depend on one flagship device.
+
+**Exit condition:** the character feels present and expressive on supported iPhones, with a credible performance path.
+
+## Milestone 6 — Simulation experiments
 
 Run many seeded characters over hundreds or thousands of simulated days.
 
@@ -78,11 +102,10 @@ Use logs and aggregate metrics to find degenerate behaviours, repetitive loops, 
 
 **Exit condition:** the simulation produces varied, coherent lives without frequent deadlocks, runaway values, or arbitrary state changes.
 
-## Out of scope for the first prototype
+## Out of scope for the initial simulation prototype
 
-- 3D or 2D character graphics;
-- animation and camera controls;
-- mobile app implementation;
+- production-quality environments and content;
+- complete mobile application and store release;
 - accounts and online services;
 - player-to-player encounters;
 - real-world location integration;
@@ -93,4 +116,4 @@ These can be considered after the simulation demonstrates that the characters ar
 
 ## Development principle
 
-Build the underlying person before building the interface around them. If the headless simulation is not interesting to inspect, rendering it will not solve the core problem.
+Build the underlying person and prove their visual presence in parallel. Simulation creates believable agency; presentation makes that person emotionally legible to the player. Neither should be used to disguise weaknesses in the other.
