@@ -155,3 +155,31 @@ If the player does not respond before the event resolves, the simulation proceed
 - No event should require the player to be constantly available. Windows should be paced around the fictional situation, not designed as punitive real-world deadlines.
 - Outcomes and conversations can create episodic memories and affect relationships, confidence, plans, and future decisions.
 - The human may later refer to the player's involvement—or lack of involvement—according to their own interpretation, but absence alone is not a reason to punish the player.
+
+
+## 15. Interior-first world and visual scope
+
+The initial world is built around interiors rather than a seamless explorable outdoor environment. This keeps the visual scope focused and allows more of the rendering, art, animation, and performance budget to be spent on the human and the spaces where important interactions happen.
+
+Potential spaces include:
+- the human's home, with living room, bedroom, kitchen, and bathroom;
+- cafés and restaurants;
+- workplaces suited to the character's occupation;
+- friends' and family members' homes;
+- selected social venues such as a gym, arcade, or studio.
+
+The home is especially important. It should persist and gradually become recognisably theirs. The human can independently rearrange furniture, leave everyday belongings around, acquire possessions, display photographs and souvenirs, and develop decorating preferences. The player may also personalise the space, but the human remains free to appreciate, ignore, move, or dislike changes. Their home should reflect their habits, experiences, tastes, and changing circumstances—not function as a static showroom.
+
+A location can be represented as a set of connected or separately loaded interior spaces. The wider neighbourhood can remain an abstract map, activity selector, or social network in the initial product; it does not require fully explorable outdoor streets. Transitions between locations can be handled through loading, short travel presentation, or narrative summaries as appropriate.
+
+### Visual benchmark and priorities
+
+Realistic life-simulation presentation such as inZOI is a useful reference for character detail and interior quality, but Pet Human should develop its own visual identity and more intimate observational framing. Priorities are expressive human presence, believable materials, natural interior lighting, lived-in clutter, personal objects, and animation that makes ordinary moments feel authentic. Photorealism is not an end in itself; consistency, performance, and emotional believability matter more.
+
+### Scope guardrails
+
+- Do not make a seamless open world a prerequisite for a convincing life simulation.
+- Reuse modular furniture, fixtures, materials, and prop sets where appropriate, while giving important locations distinct identities.
+- Keep spaces persistent where changes matter to the human's history and routines.
+- Treat environmental changes as simulation events when they reveal preferences, memories, relationships, or personal growth.
+- Validate the visual target on the intended iPhone range; do not assume desktop-quality rendering features will be available or performant on every mobile device.
