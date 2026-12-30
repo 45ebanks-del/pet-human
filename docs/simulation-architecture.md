@@ -1,0 +1,179 @@
+# Pet Human — Simulation Architecture
+
+## 1. Architecture goals
+
+The first implementation should be a headless Python simulation. It should be possible to generate characters, run them for many simulated days, inspect their decisions, and test system interactions without a graphics engine, mobile application, network service, or language model.
+
+The architecture should support later presentation and online layers without making them dependencies of the simulation core.
+
+Primary goals:
+- keep character state authoritative and explicit;
+- separate decision-making from dialogue;
+- make time advancement event-driven;
+- make simulations reproducible with seeds;
+- make decisions and state changes inspectable;
+- keep systems independently testable.
+
+## 2. Conceptual components
+
+### Character model
+Owns persistent character data: identity, personality, preferences, needs, emotional state, possessions, location, activity, plans, and timestamps.
+
+### Needs and emotion system
+Updates need pressures and emotional state in response to time and events.
+
+### Memory system
+Creates, retrieves, and ages episodic memories. It provides relevant memories to decision-making and dialogue.
+
+### Relationship system
+Tracks directed relationship dimensions and applies changes from interpreted events.
+
+### Awareness system
+Evaluates evidence of an external observer and updates the character's awareness state.
+
+### Decision engine
+Builds viable actions, scores them, chooses an action, and records the factors that influenced the choice.
+
+### World and event system
+Owns locations, opportunities, scheduled events, and event resolution.
+
+### Simulation orchestrator
+Advances time, processes events in order, coordinates systems, and persists the resulting state.
+
+### Presentation and dialogue adapters
+Convert state and event history into activity logs, UI views, and eventually dialogue. These layers must not own core simulation truth.
+
+## 3. Suggested dependency direction
+
+The simulation orchestrator coordinates the systems. Systems operate on explicit character and world state and exchange structured events or results.
+
+A useful conceptual flow is:
+
+Character state + world context + memories + relationships
+→ candidate actions
+→ utility scoring
+→ selected action
+→ event resolution
+→ updated character state and memories
+→ activity log and presentation
+
+Awareness observes relevant events alongside the other systems. It is not a replacement for the decision engine.
+
+## 4. Event-driven time
+
+A character should store:
+- last simulated timestamp;
+- current activity and its expected end time;
+- scheduled future events;
+- current location;
+- current needs and emotional state;
+- current plans and relevant context.
+
+When advancing to a target time, the orchestrator processes the next event due before that target. It updates state to the event time, resolves the event, and continues until the target is reached.
+
+A simplified loop:
+
+1. Find the next scheduled event or activity completion.
+2. Advance time-dependent values to that timestamp.
+3. Resolve the event.
+4. Apply resulting state changes and memories.
+5. Re-evaluate decisions if necessary.
+6. Schedule the next event.
+7. Repeat until the requested target time is reached.
+
+Avoid simulating every second. Use meaningful event boundaries and periodic coarse updates only where needed.
+
+## 5. Structured events
+
+Events should be explicit data, not just strings in a log. An event can contain:
+- unique identifier;
+- timestamp;
+- event type;
+- participants;
+- location;
+- relevant objects;
+- outcome;
+- cause or initiating action;
+- visibility to each participant;
+- metadata needed by systems.
+
+Systems can subscribe to or process event types they care about. For example, a social encounter may update memories and relationships, while an unexplained object movement may also contribute evidence to awareness.
+
+The event log should make it possible to reconstruct why an outcome occurred.
+
+## 6. Decision scoring
+
+An action evaluator should expose its score components. For example:
+
+- need satisfaction;
+- preference match;
+- social opportunity;
+- memory influence;
+- mood influence;
+- schedule compatibility;
+- player suggestion influence;
+- risk, effort, or inconvenience.
+
+The final score can combine weighted terms and controlled noise. The weights should be configurable and tested. Avoid hard-coding a single universal priority order.
+
+The selected action should include a trace explaining the leading factors. This is essential for balancing and debugging.
+
+## 7. Determinism and random state
+
+Use an explicit random-number generator associated with a simulation or character seed. Do not rely on uncontrolled global randomness.
+
+Tests should be able to reproduce:
+- generated character traits;
+- candidate action scores;
+- selected actions;
+- event sequences;
+- awareness changes.
+
+Where independent character streams are needed, derive stable sub-seeds from the root seed and character identifier.
+
+Determinism should be preserved across a given version of the simulation. If an algorithm change intentionally changes outcomes, update the simulation version and tests accordingly.
+
+## 8. Persistence
+
+The prototype can initially serialise state to JSON. Keep the data model versioned so that future schema changes can be migrated.
+
+Persist enough information to resume accurately:
+- character state;
+- current activity;
+- scheduled events;
+- last simulated timestamp;
+- random generator state or a reproducible event-seed strategy;
+- memories and relationship data;
+- simulation schema/version.
+
+Do not persist derived presentation strings as the source of truth.
+
+## 9. Testing strategy
+
+Use unit tests for individual systems and integration tests for event sequences.
+
+Important tests include:
+- identical seeds and inputs produce identical initial characters;
+- a character can reject a player suggestion;
+- an unwanted repeated suggestion can affect relationship state;
+- memories influence later decisions;
+- relationships are directional;
+- a character can become more independent without becoming unhappy;
+- awareness increases in response to relevant repeated evidence;
+- ordinary events do not automatically cause awareness escalation;
+- offline catch-up processes events chronologically;
+- long absences are bounded and do not create runaway event counts;
+- dialogue or log generation cannot mutate authoritative state.
+
+## 10. Future extension points
+
+The following should remain outside the core until the simulation is proven:
+- graphical character rendering;
+- mobile UI and notifications;
+- remote dialogue generation;
+- accounts and cloud persistence;
+- multiplayer encounters;
+- real-world proximity features;
+- economy, monetisation, and live operations.
+
+The core should expose clean interfaces so these can be added without rewriting character logic.
