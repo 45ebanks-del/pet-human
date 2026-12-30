@@ -36,3 +36,7 @@ Visual fidelity is a core part of the experience, not a final polish pass. The h
 
 **The player should feel like they are getting to know a person, not operating a machine.**
 \n## Gameplay loop structure\n\nThe game has one overarching life-simulation loop supported by smaller, interlocking loops: daily interaction, needs and lifestyle, relationship development, discovery, personalisation, and awareness/consequences. These loops operate at different timescales and should reinforce one another rather than become separate checklists. See [Gameplay systems](docs/gameplay-systems.md) for the detailed breakdown.\n
+
+## Time-sensitive story events
+
+Significant events can create a temporary opportunity for the player to participate. A notification may invite the player into an unfolding situation while there is still time to talk, listen, or offer a suggestion. The human retains the final decision. If the player misses the opportunity, life continues and the player receives a retrospective account. The event system exists to create meaningful participation and curiosity, not to punish absence or manufacture urgency.
