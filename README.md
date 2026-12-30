@@ -40,3 +40,8 @@ Visual fidelity is a core part of the experience, not a final polish pass. The h
 ## Time-sensitive story events
 
 Significant events can create a temporary opportunity for the player to participate. A notification may invite the player into an unfolding situation while there is still time to talk, listen, or offer a suggestion. The human retains the final decision. If the player misses the opportunity, life continues and the player receives a retrospective account. The event system exists to create meaningful participation and curiosity, not to punish absence or manufacture urgency.
+
+
+## Interior-focused visual direction
+
+The current visual scope is **interiors only**. Rather than building a large open world, the project will concentrate graphical fidelity on detailed, characterful indoor spaces: the human's home, cafés, workplaces, friends' homes, and selected social venues. The first proof is one highly realised apartment and one convincing human. This is a scope and quality strategy, not a commitment to a particular final art style; inZOI is a useful visual reference for realistic character and interior presentation.
