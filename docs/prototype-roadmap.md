@@ -179,3 +179,19 @@ Build a small, simulation-grounded social network that makes the wider world int
 ### Later online extension
 
 Once the local social simulation is reliable, extend it to encounters between characters associated with different player accounts. Shared interactions must be server-authoritative and consistent across clients. Owners can influence their own character but cannot command another player's character. Privacy, visibility, consent, and abuse protections must be designed before real-world proximity features are introduced.
+
+## Milestone 10 — Popularity, reputation and public attention
+
+Extend the shared social simulation so that humans can become recognised within communities and, in some cases, become widely known.
+
+- Add distinct recognition, reputation, influence, social-reach, and notoriety dimensions.
+- Segment recognition and reputation by relevant audiences or communities rather than relying on one global score.
+- Link changes to real events such as creative work, professional achievements, public appearances, posts, recommendations, criticism, and social encounters.
+- Let other characters independently decide whether to follow, share, praise, criticise, invite, collaborate, or ignore.
+- Model both opportunities and costs of attention, including invitations, collaborations, pressure, gossip, unwanted attention, and relationship strain.
+- Make the human's personality and preferences influence whether they seek, enjoy, tolerate, or avoid fame.
+- Connect exploitative popularity farming to the existing awareness and UEA systems through contextual evidence and patterns of behaviour.
+- Ensure ordinary posting, legitimate promotion, fame, high engagement, and purchases do not trigger UEA scrutiny by themselves.
+- Add privacy and audience tests, including opt-in rules for any real-world identity linkage involving public figures or celebrity players.
+
+**Exit condition:** characters can become locally or widely recognised through believable simulated activity; attention produces both opportunities and complications; popularity remains contextual and cannot be directly purchased or safely manufactured by overriding other characters' autonomy.
