@@ -394,3 +394,9 @@ Do not flag ordinary posting, legitimate promotion, high follower counts, public
 ### Visibility and privacy
 
 Popularity information must respect the existing knowledge and audience model. Characters should not know about a post or event unless they could have seen it, been told about it, or reasonably inferred it. Public figures and celebrity players must be able to opt into any real-world identity linkage; the game must not reveal private account identity by default.
+
+## UEA access, governance and enforcement boundaries
+
+UEA operational jobs and administrative interfaces are reserved for authenticated developer accounts. Ordinary players encounter the UEA through the game's fiction and consequences, not through privileged enforcement controls. Separate permissions should cover simulation inspection, awareness investigation, popularity-abuse review, account enforcement, and UEA configuration. No single ordinary developer role should automatically imply every administrative capability.
+
+UEA review should be evidence-based and contextual. It can identify patterns such as repeatedly forcing encounters, coercing endorsements, manipulating other characters into praise, or creating artificial engagement loops. It must not treat fame, high engagement, frequent legitimate posting, ordinary promotion, or spending as abuse by themselves. Player-facing consequences should remain consistent with the established awareness and autonomy systems; internal moderation actions should be separately recorded and reviewable.
