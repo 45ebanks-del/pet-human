@@ -50,3 +50,11 @@ The current visual scope is **interiors only**. Rather than building a large ope
 ## Object affordances and environmental modifiers
 
 Objects are active parts of the simulation, not decorative props. They expose contextual affordances (such as sitting, drinking, cooking, offering, or observing) that characters evaluate as possible actions. Interactions can modify needs, comfort, emotion, preferences, and social opportunities. Objects also have persistent state such as occupancy, condition, contents, ownership, and location. Characters may notice other people's interactions and develop desires or memories in response.
+
+## Shared social world and player-driven stories
+
+The world should feel like a connected social ecosystem, not a collection of isolated NPC routines. Characters form relationships, exchange messages, make plans, post about their experiences, and influence one another. In a later online version, characters belonging to different players can meet and develop relationships through the same authoritative simulation.
+
+Players can discover stories through several imperfect information channels: private messages they are legitimately shown, public social-media activity, in-person observation, and things their human chooses to share. These channels may reveal different perspectives and should not expose every detail of a character's private life. Gossip can be incomplete or mistaken.
+
+The player is an observer and potential influence, not an omniscient administrator. Curiosity and social discovery are core parts of the experience; intrusive interference remains distinct from harmless observation and can contribute to awareness.
