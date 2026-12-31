@@ -249,3 +249,17 @@ Potential warning signals include repeatedly forcing social encounters, coercing
 The following are not violations by themselves: posting frequently, promoting genuine work, receiving many followers, becoming famous, buying ordinary cosmetic or home items, or spending money in the game. The UEA must respond to abusive conduct and attempts to override character autonomy—not popularity, ambition, or purchases.
 
 Popularity must not be purchasable as a direct stat boost, nor should payment buy followers, affection, trust, obedience, or immunity from UEA consequences. A player can support their human's ambitions, but the human decides what opportunities to pursue and how much public attention they want.
+
+## 15. UEA governance and developer-only operations
+
+The User Enforcement Agency has two connected identities: an in-world organisation that enforces the boundaries of the simulated world, and a real operational system that helps protect the live service from abusive manipulation. UEA jobs, investigation consoles, enforcement controls, and configuration tools are not player-facing gameplay menus; access is restricted to authenticated developer accounts.
+
+Developer access is role-based and least-privilege. Simulation inspection, awareness investigation, popularity-manipulation review, account enforcement, and UEA configuration should be separately permissioned. Privileged actions must be auditable, recording the developer identity, reason, timestamp, affected account or character, and resulting change. Live character state must not be silently rewritten. Developers should have a separate test environment for experiments, simulations, and enforcement testing.
+
+The UEA must distinguish legitimate ambition from abuse. Popularity, frequent posting, legitimate promotion, high engagement, and ordinary purchases are not violations. Scrutiny is based on contextual evidence of coercion, forced interactions, artificial engagement, or repeated attempts to override character autonomy.
+
+## 16. Device-agnostic development, iPhone-first release
+
+The product should be architected for multiple device platforms while targeting iPhone as the first commercial launch. Android can serve as the primary day-to-day development and testing platform where available, but iOS compatibility must be checked throughout development rather than treated as a final port. This is a launch-order decision, not a platform-exclusive design.
+
+Keep the simulation core, character data, save format, social rules, and backend contracts platform-independent. Isolate platform-specific capabilities—notifications, authentication, in-app purchases, permissions, and device integration—behind adapters. Rendering quality and performance must scale to a defined range of supported iPhones and be validated on physical iOS hardware before release. Remote device services and external testers can supplement, but not permanently replace, physical-device validation.
