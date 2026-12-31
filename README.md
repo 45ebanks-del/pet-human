@@ -58,3 +58,9 @@ The world should feel like a connected social ecosystem, not a collection of iso
 Players can discover stories through several imperfect information channels: private messages they are legitimately shown, public social-media activity, in-person observation, and things their human chooses to share. These channels may reveal different perspectives and should not expose every detail of a character's private life. Gossip can be incomplete or mistaken.
 
 The player is an observer and potential influence, not an omniscient administrator. Curiosity and social discovery are core parts of the experience; intrusive interference remains distinct from harmless observation and can contribute to awareness.
+
+## Popularity and public attention
+
+Humans can become popular through genuine social activity, creative work, professional achievements, community participation, and the relationships they build. Popularity creates new opportunities and complications, but it is not a player-controlled score to farm. Recognition, reputation, influence, social reach, and notoriety should be distinguishable. The human's personality and preferences determine whether attention is welcome, stressful, or unwanted.
+
+Attempts to manufacture popularity through coercion, forced interactions, artificial engagement, or repeated manipulation can attract scrutiny from the User Enforcement Agency (UEA). Ordinary posting, legitimate promotion, social success, and spending on appearance or home customisation are not violations. The UEA responds to abusive manipulation, not ambition or fame itself.
