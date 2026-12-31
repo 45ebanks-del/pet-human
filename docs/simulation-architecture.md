@@ -263,3 +263,49 @@ Test at minimum:
 - object contention is resolved consistently;
 - interrupted interactions leave valid object and character state;
 - emitted events can update memories and relationships without duplicate application.
+
+## Shared social simulation and information visibility
+
+The social ecosystem should be built on the same authoritative event and character-state systems as everyday life. Messaging, social-media activity, gossip, and in-person encounters are not independent narrative generators; they are ways characters communicate or learn about events that have actually occurred.
+
+### Social event model
+
+A social event may include:
+- event ID and type;
+- timestamp and location or communication channel;
+- initiating character and participants;
+- content or action, represented as structured data before presentation;
+- participant knowledge and visibility/audience rules;
+- relationship context and relevant memories;
+- delivery, response, and read/seen state where appropriate;
+- causal links to the events that prompted it.
+
+Examples include a meeting, message sent, message received, invitation, post published, comment, rumour shared, plan changed, or relationship milestone.
+
+### Knowledge and visibility
+
+Separate world truth from what each character knows and what the player is allowed to see. A character's knowledge should be updated only through observation, communication, or reasonable inference. The player-facing client receives a filtered view based on the human's participation, permissions, and what the human chooses to share.
+
+Do not model social media as an omniscient event log. Public, follower-limited, private, and direct communication have different audiences. Gossip should carry provenance and confidence so that a character can repeat something inaccurately without the simulation treating it as confirmed truth.
+
+### Communication decisions
+
+Sending, answering, ignoring, delaying, or composing a message should be candidate actions in the normal decision system. Their utility can depend on urgency, personality, social obligation, emotional state, relationship, current activity, and memory. Posting frequency and content should reflect individual preferences and circumstances.
+
+Presentation text can be generated from structured communication intent and context, but dialogue generation must not create authoritative events or grant characters knowledge they do not possess.
+
+### Cross-account encounters
+
+For online encounters between characters owned by different players, a server-authoritative service must resolve the shared interaction and persist one consistent event history. Each client receives the same outcome filtered through its own character's knowledge and visibility permissions. Player input is attached to the relevant character and evaluated by that character's decision process; it cannot directly mutate another player's character.
+
+### Testing requirements
+
+Test that:
+- private messages are visible only to permitted participants;
+- public and audience-limited posts respect visibility rules;
+- characters cannot refer to information they have not learned;
+- gossip preserves source and uncertainty;
+- message and post decisions vary with personality and context;
+- social events create consistent memories and relationship effects;
+- cross-account encounters resolve once and produce consistent outcomes;
+- presentation or LLM-generated text cannot invent authoritative social events.
