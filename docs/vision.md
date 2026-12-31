@@ -216,3 +216,36 @@ The design must distinguish observation from interference. Looking at public act
 The social network must be grounded in simulation events. Messages, posts, comments, and gossip should reflect real character experiences, knowledge, motivations, and relationships—not fabricate events merely to keep the feed busy. Characters should also be free not to post or explain themselves.
 
 The social ecosystem is intended to make the world feel inhabited: the player follows one human, but gradually discovers that everyone around them has a life of their own.
+
+## Popularity, reputation and public attention
+
+Popularity is a possible long-term outcome of a human's life and social activity. It gives players another ambition—helping their human become recognised—without turning the human into a controllable influencer or an engagement-generation machine.
+
+Popularity is not a single universal score. The simulation should distinguish:
+- **Recognition:** how widely the human is known.
+- **Reputation:** what different people think of them, including positive, negative, and mixed opinions.
+- **Influence:** how much their views or actions affect other people.
+- **Social reach:** the size, activity, and composition of their social audience and network.
+- **Notoriety:** how widely controversial or negative events are known.
+
+These dimensions can vary by community, location, profession, interest, and audience. Someone may be respected but not widely recognised, famous but disliked, or influential within a small specialist community. Popularity should emerge through genuine relationships, creative work, professional achievements, community involvement, and social activity—not through a single repetitive optimisation loop.
+
+### Attention creates opportunities and costs
+
+Recognition can lead to invitations, collaborations, career opportunities, new relationships, messages, and people recognising the human in public. It can also create pressure, unwanted attention, gossip, jealousy, privacy loss, and uncertainty about whether new acquaintances are sincere. Existing relationships may change if the human becomes busier or feels that others are treating them differently.
+
+The human's personality and preferences shape their response. One person may enjoy public attention; another may find it exhausting, protect their privacy, or deliberately step away. Popularity must not automatically increase happiness or be treated as universally desirable.
+
+### Celebrity and shared-world effects
+
+The shared social ecosystem can produce in-game celebrities: humans whose work, relationships, posts, or public actions become widely known among other characters and players. Real-world public figures who play the game could also attract attention to their own human, but identity disclosure and public visibility must be opt-in and privacy-preserving. A player's real-world fame must not grant control over other characters or bypass normal simulation rules.
+
+### UEA and artificial popularity
+
+The User Enforcement Agency (UEA) is an anti-abuse boundary, not an anti-success system. It should distinguish legitimate popularity-building from exploitative attempts to manufacture it.
+
+Potential warning signals include repeatedly forcing social encounters, coercing characters into promotion, manipulating people into praise or engagement, or exploiting repetitive loops to inflate reach or reputation. These behaviours may contribute to awareness and UEA scrutiny when they form a pattern of intrusive manipulation.
+
+The following are not violations by themselves: posting frequently, promoting genuine work, receiving many followers, becoming famous, buying ordinary cosmetic or home items, or spending money in the game. The UEA must respond to abusive conduct and attempts to override character autonomy—not popularity, ambition, or purchases.
+
+Popularity must not be purchasable as a direct stat boost, nor should payment buy followers, affection, trust, obedience, or immunity from UEA consequences. A player can support their human's ambitions, but the human decides what opportunities to pursue and how much public attention they want.
