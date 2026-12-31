@@ -321,3 +321,45 @@ When an interaction occurs, emit a structured event containing the actor, object
 - Object occupancy, contents, and availability must be authoritative to prevent contradictory interactions.
 - Avoid combinatorial hard-coding: define reusable affordances and effect rules that can be applied to many objects.
 - Presentation animations should reflect resolved simulation interactions; an animation alone must not silently mutate authoritative state.
+
+## Social ecosystem, messages, and social media
+
+The social layer is a presentation and interaction surface over the underlying character simulation. It must not become a separate source of truth. Messages, posts, comments, and gossip are generated from actual events, character knowledge, relationships, and motivations.
+
+### Communication channels
+
+- **Direct messages:** private conversations between characters who have exchanged contact details or otherwise have a communication channel. Messages can contain plans, questions, disagreements, jokes, emotional disclosures, and follow-ups to shared experiences.
+- **Social-media posts:** public or audience-limited updates, photos, comments, reactions, and replies. Characters differ in how frequently they post, what they share, and how they present themselves.
+- **In-person observation:** encounters, body language, social group behaviour, and environmental clues that the player can witness.
+- **Human-to-player sharing:** the human may choose to tell the player about a conversation, event, or relationship. Their account reflects their perspective and may omit details.
+
+### Information visibility and perspective
+
+Every communication or social event needs visibility rules. A character should know only what they witnessed, were told, or could reasonably infer. The player should only see private messages when their human is a participant or has chosen to share them. Public posts may still be audience-limited, and the player should not receive a universal feed of every character's activity.
+
+Information can be incomplete or contradictory. A post may show someone appearing happy while private messages reveal a disagreement. Gossip can be mistaken, exaggerated, or based on partial knowledge. The player can connect clues but should not be guaranteed the full truth.
+
+### Social behaviour
+
+Characters decide whether to message, reply, post, comment, invite someone, accept a plan, or ignore a communication. Decisions use the same utility system as physical activities and are influenced by personality, preferences, emotional state, memories, relationship state, social context, and opportunity.
+
+A character's communication style should be individual. Some people post frequently; others rarely share anything. Some reply immediately; others procrastinate or avoid difficult conversations. A character may read a message and not respond, misunderstand a tone, or change plans.
+
+### Emergent social stories
+
+A single social event can produce a chain across multiple systems: two characters meet, exchange contact details, message later, arrange another meeting, become closer, and eventually refer to the original encounter in a memory or conversation. A disagreement can similarly lead to delayed replies, indirect posts, gossip, avoidance, or reconciliation.
+
+Social content must be causally grounded. Do not fabricate posts or messages solely to create engagement. Characters can be quiet, unavailable, private, or socially inactive for believable reasons.
+
+### Online shared-world consistency
+
+When characters from different player accounts interact, the encounter and resulting relationship changes must be authoritative and consistent for all participants. Owners can influence their own human but cannot command another player's character. Both clients should receive the same resolved event history, while each player's information view is filtered by their character's knowledge and communication permissions.
+
+### Design guardrails
+
+- Do not turn the social feed into an infinite engagement treadmill.
+- Do not make characters post constantly to generate content.
+- Do not expose private messages or personal information without a character-appropriate reason and permission.
+- Do not make harmless observation equivalent to intrusive intervention.
+- Do not punish a character for not posting, replying, or checking in with the player.
+- Do not allow player purchases to buy relationships, private information, or control over another character.
