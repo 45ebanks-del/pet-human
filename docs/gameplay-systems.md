@@ -363,3 +363,34 @@ When characters from different player accounts interact, the encounter and resul
 - Do not make harmless observation equivalent to intrusive intervention.
 - Do not punish a character for not posting, replying, or checking in with the player.
 - Do not allow player purchases to buy relationships, private information, or control over another character.
+
+## Popularity and reputation system
+
+Popularity should emerge from the existing social, relationship, career, event, and communication systems. It is an additional long-term player ambition, not a standalone follower counter or a resource that can be directly purchased.
+
+### Separate dimensions
+
+At minimum, keep these concepts distinct:
+- recognition: how many people know of the human, segmented by relevant community or audience;
+- reputation: the opinions people hold, which can differ between individuals and groups;
+- influence: the human's ability to affect opinions, decisions, or activity;
+- social reach: audience size, composition, and engagement across communication channels;
+- notoriety: awareness of controversial or negative events.
+
+Avoid collapsing these into one score. Popularity should be contextual: a person can be well known in a music scene but unknown elsewhere, respected but not famous, or highly visible with a poor reputation.
+
+### Sources and consequences
+
+Recognition may grow through genuine social relationships, creative output, professional achievements, community participation, public events, and social-media activity. Other characters decide independently whether to follow, share, recommend, criticise, invite, or ignore the human. Their responses must reflect their own knowledge, interests, relationships, and motivations.
+
+Attention can create opportunities—messages, invitations, collaborations, career progression, and new encounters—as well as costs such as pressure, gossip, jealousy, unwanted attention, privacy loss, and strain on existing relationships. A human's personality determines whether they seek, enjoy, tolerate, or avoid attention. Popularity is not an automatic happiness modifier.
+
+### UEA anti-exploitation boundary
+
+The UEA should distinguish genuine social success from artificial popularity farming. Repeatedly forcing encounters, coercing endorsements, manipulating characters into praise, or exploiting engagement loops may be treated as intrusive attempts to override autonomy. A pattern of such behaviour can contribute to awareness and UEA intervention.
+
+Do not flag ordinary posting, legitimate promotion, high follower counts, public recognition, or purchases as abuse. Money must not directly buy popularity, followers, favourable opinions, or protection from consequences. The system should assess patterns and context rather than punish one isolated action without cause.
+
+### Visibility and privacy
+
+Popularity information must respect the existing knowledge and audience model. Characters should not know about a post or event unless they could have seen it, been told about it, or reasonably inferred it. Public figures and celebrity players must be able to opt into any real-world identity linkage; the game must not reveal private account identity by default.
