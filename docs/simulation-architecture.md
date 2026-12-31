@@ -309,3 +309,19 @@ Test that:
 - social events create consistent memories and relationship effects;
 - cross-account encounters resolve once and produce consistent outcomes;
 - presentation or LLM-generated text cannot invent authoritative social events.
+
+## Popularity, reputation and UEA safeguards
+
+Popularity should be represented as simulation state derived from social events, not as a client-side counter. Keep recognition, reputation, influence, social reach, and notoriety separate and, where appropriate, segmented by audience or community.
+
+Popularity updates should be causally linked to events such as public posts, creative work, professional achievements, public appearances, recommendations, criticism, and social encounters. Each event should record its audience, visibility, source, participants, and the characters who could plausibly learn about it. Audience exposure and character knowledge must remain distinct: a post can be visible to an audience without every member having read or understood it.
+
+The simulation should model attention as both opportunity and cost. Increased recognition can generate invitations, messages, collaborations, and encounters, while also increasing pressure, gossip, unwanted attention, and relationship strain. The human's personality and preferences determine how they respond; popularity must not be a universal happiness bonus.
+
+### Anti-exploitation and UEA
+
+The UEA should evaluate patterns of intrusive manipulation intended to manufacture social outcomes. Relevant evidence may include repeated forced encounters, coerced endorsements, manipulation of characters into praise, or exploitative engagement loops. Such evidence can feed the existing awareness system; the UEA should not be a simplistic threshold triggered by a high popularity value.
+
+Legitimate promotion, frequent posting, high engagement, fame, and ordinary purchases are not violations by themselves. Do not allow direct purchases of popularity, followers, favourable opinions, affection, obedience, or immunity from UEA consequences.
+
+All popularity and UEA changes must be explainable through structured events and causal traces. The presentation layer may display a simplified summary, but cannot independently award popularity or decide that abuse occurred.
