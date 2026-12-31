@@ -64,3 +64,13 @@ The player is an observer and potential influence, not an omniscient administrat
 Humans can become popular through genuine social activity, creative work, professional achievements, community participation, and the relationships they build. Popularity creates new opportunities and complications, but it is not a player-controlled score to farm. Recognition, reputation, influence, social reach, and notoriety should be distinguishable. The human's personality and preferences determine whether attention is welcome, stressful, or unwanted.
 
 Attempts to manufacture popularity through coercion, forced interactions, artificial engagement, or repeated manipulation can attract scrutiny from the User Enforcement Agency (UEA). Ordinary posting, legitimate promotion, social success, and spending on appearance or home customisation are not violations. The UEA responds to abusive manipulation, not ambition or fame itself.
+
+## UEA governance and developer authority
+
+The User Enforcement Agency (UEA) has an in-world role as the boundary-enforcement organisation and a real operational role in protecting the live service from abusive manipulation. Player-facing UEA activity is part of the fiction; administrative enforcement tools are restricted to authenticated developer accounts with explicit role-based permissions. Ordinary players cannot access UEA jobs, investigation consoles, or enforcement controls.
+
+Developer access should be least-privilege and auditable. Simulation inspection, awareness investigation, popularity-manipulation review, enforcement actions, and UEA configuration are separate permissions. Every privileged action records the acting account, reason, timestamp, target, and outcome. Test and live environments must be separated; developer authority is not permission to silently rewrite live character histories.
+
+## Cross-platform development and launch strategy
+
+The game should be built with a device-agnostic architecture while prioritising an iPhone launch. Android is the primary available development and everyday testing device; iOS compatibility must be validated continuously rather than postponed until release. Keep simulation, save data, social services, and gameplay rules platform-independent, with platform adapters for notifications, authentication, purchases, and device-specific presentation. Unreal Engine remains a candidate subject to real-device performance validation. The iPhone-first launch is a release priority, not a reason to make the underlying game iOS-only.
