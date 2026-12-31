@@ -183,3 +183,36 @@ Realistic life-simulation presentation such as inZOI is a useful reference for c
 - Keep spaces persistent where changes matter to the human's history and routines.
 - Treat environmental changes as simulation events when they reveal preferences, memories, relationships, or personal growth.
 - Validate the visual target on the intended iPhone range; do not assume desktop-quality rendering features will be available or performant on every mobile device.
+
+## 15. A connected social world
+
+The human's life should exist within a wider social ecosystem. Other characters have their own routines, relationships, plans, private conversations, social identities, and memories. They should not exist solely to provide content for the player's human.
+
+Characters can exchange messages, arrange meetings, share experiences, post on social media, respond to other people's posts, and develop friendships, rivalries, or romantic relationships. Social events emerge from character motivations and circumstances rather than being inserted solely to create notifications.
+
+### Multiple perspectives and imperfect information
+
+The player discovers the world through distinct channels:
+
+- **Messages:** personal conversations and plans, visible only when the character is a participant or chooses to share them with the player.
+- **Social media:** public or audience-limited posts, photos, comments, reactions, and indirect clues about what characters are doing.
+- **Observation:** visible behaviour, body language, encounters, and interactions in shared spaces.
+- **Personal accounts:** things the human tells the player, including their own interpretation of events.
+
+These channels should not form a complete surveillance feed. A public post may conceal private conflict; a character may tell the player only part of a story; gossip may be inaccurate or missing context. The player can piece together events, but should not automatically know everything.
+
+### Player-to-player character relationships
+
+In an online version, characters associated with different player accounts may encounter one another and form relationships. Their owners do not need to be friends or even know one another. Character-to-character interactions must be resolved by the shared authoritative simulation so that both players see a consistent history.
+
+Owners may observe, discuss, and sometimes influence their own human's response, but they cannot dictate another player's character. A friendship, disagreement, crush, or falling-out should be the result of the characters' own decisions and shared experiences.
+
+### Social discovery and gossip
+
+The player experience should include the pleasure of noticing connections: who has started spending time together, why someone has gone quiet, what an unusual post might mean, or whether a planned meeting actually happened. Social information can create curiosity and stories without requiring the player to intervene.
+
+The design must distinguish observation from interference. Looking at public activity or witnessing an ordinary encounter is not inherently an awareness trigger. Repeatedly manipulating people or their surroundings, forcing interactions, or attempting to override autonomy may be interpreted as intrusive and contribute to awareness.
+
+The social network must be grounded in simulation events. Messages, posts, comments, and gossip should reflect real character experiences, knowledge, motivations, and relationships—not fabricate events merely to keep the feed busy. Characters should also be free not to post or explain themselves.
+
+The social ecosystem is intended to make the world feel inhabited: the player follows one human, but gradually discovers that everyone around them has a life of their own.
