@@ -325,3 +325,15 @@ The UEA should evaluate patterns of intrusive manipulation intended to manufactu
 Legitimate promotion, frequent posting, high engagement, fame, and ordinary purchases are not violations by themselves. Do not allow direct purchases of popularity, followers, favourable opinions, affection, obedience, or immunity from UEA consequences.
 
 All popularity and UEA changes must be explainable through structured events and causal traces. The presentation layer may display a simplified summary, but cannot independently award popularity or decide that abuse occurred.
+
+## Platform boundary and cross-platform services
+
+The simulation and authoritative game rules must not depend on a specific mobile operating system. Character state, memories, relationships, popularity, awareness, event resolution, save data, and social visibility rules should use versioned platform-neutral models and service contracts. The client adapts those models to its platform; platform-specific services such as notifications, authentication, in-app purchases, permissions, and device capabilities sit behind explicit adapters.
+
+The current release strategy is iPhone-first, while Android is the primary available day-to-day development device. This must not create an Android-only prototype that later requires a rewrite for iOS. Maintain an iOS build and compatibility-validation path early, including checks for rendering features, memory, thermal behaviour, frame pacing, battery use, app lifecycle, permissions, and store integration. Use remote device testing and external testers to broaden coverage, then validate release candidates on physical iPhones.
+
+## UEA administrative security model
+
+UEA administrative functionality is a privileged service boundary, not a player-accessible game feature. Authenticate developer identities separately from ordinary player accounts and enforce role-based, least-privilege permissions on the server. Suggested permission domains are simulation inspection, awareness investigation, popularity-abuse review, account enforcement, and UEA configuration. Sensitive operations require an explicit reason and produce immutable audit records containing actor, permission, target, timestamp, operation, and outcome.
+
+Keep test, staging, and production environments isolated. Developer tools should default to read-only inspection; state-changing operations require explicit permission and confirmation. Never allow a client-side flag, hidden menu, or ordinary account attribute to grant UEA authority. Administrative intervention must not silently rewrite character history: record any approved intervention as a traceable system event, with appropriate access controls. Protect audit records from modification by the account being investigated.
