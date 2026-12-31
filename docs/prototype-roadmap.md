@@ -195,3 +195,31 @@ Extend the shared social simulation so that humans can become recognised within 
 - Add privacy and audience tests, including opt-in rules for any real-world identity linkage involving public figures or celebrity players.
 
 **Exit condition:** characters can become locally or widely recognised through believable simulated activity; attention produces both opportunities and complications; popularity remains contextual and cannot be directly purchased or safely manufactured by overriding other characters' autonomy.
+
+## Milestone 11 — Cross-platform foundations and iPhone-first validation
+
+Build the project so that the first release can target iPhone without making the simulation or core game architecture iOS-exclusive.
+
+- Keep simulation, save data, social rules, and gameplay services platform-independent.
+- Define platform adapters for notifications, authentication, purchases, permissions, and lifecycle events.
+- Use Android as the available day-to-day development and testing device while maintaining an iOS build and compatibility path from the beginning.
+- Validate Unreal Engine rendering and performance against a defined range of iPhones, not only a flagship device.
+- Add remote real-device testing and external iOS testers to the validation workflow.
+- Test frame pacing, memory, thermal behaviour, battery impact, app suspension/resumption, notification delivery, and purchase flows on iOS.
+- Reserve physical iPhone testing for important integration milestones and release-candidate validation.
+
+**Exit condition:** the same core simulation and gameplay contracts work across Android and iOS, and the iPhone release candidate passes real-device performance and lifecycle testing.
+
+## Milestone 12 — UEA developer operations and audit controls
+
+Implement the real administrative layer behind the fictional User Enforcement Agency.
+
+- Restrict UEA jobs, investigation tools, and enforcement interfaces to authenticated developer accounts.
+- Add server-side role-based, least-privilege permissions for simulation inspection, awareness investigation, popularity-abuse review, account enforcement, and UEA configuration.
+- Separate test/staging environments from production and provide safe simulation fixtures for abuse-pattern testing.
+- Make inspection read-only by default; require explicit permission and reason for state-changing operations.
+- Record privileged actions in tamper-resistant audit history, including actor, reason, timestamp, target, operation, and outcome.
+- Ensure ordinary player accounts and client-side state cannot grant or impersonate developer authority.
+- Test permission boundaries, denied access, audit completeness, and the distinction between legitimate popularity growth and exploitative manipulation.
+
+**Exit condition:** only authorised developer roles can access UEA operational functions; every privileged action is attributable and auditable; live character state cannot be silently altered.
