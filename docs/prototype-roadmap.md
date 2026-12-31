@@ -159,3 +159,23 @@ Build the first shared-room experiment around objects as active simulation syste
 - Provide an observer/debug view showing each character's state, candidate actions, decision scores, active affordances, object state, and recent events.
 
 **Exit condition:** several independently simulated characters can share a furnished room and produce coherent, non-scripted interaction chains. Objects create opportunities and influence state, but characters remain free to ignore, pursue, or interpret those opportunities differently.
+
+## Milestone 9 — Social ecosystem and gossip
+
+Build a small, simulation-grounded social network that makes the wider world interesting to observe.
+
+- Add character contact details and communication relationships.
+- Implement direct messages, invitations, replies, and ignored or delayed messages.
+- Add a basic social-media model with audience visibility, posts, comments, and reactions.
+- Tie every message and post to real character state, events, knowledge, and motivations.
+- Add character-specific communication and posting tendencies.
+- Track what each character knows, how they learned it, and whether information is certain, inferred, or gossip.
+- Give the player a filtered view through their human's participation, permissions, public activity, and voluntary sharing.
+- Create small emergent story chains spanning in-person meetings, messages, social posts, plans, and relationship changes.
+- Keep observation separate from intrusive intervention in the awareness system.
+
+**Exit condition:** several characters can develop a coherent social story across in-person interactions and digital communication. The player can discover clues and gossip without receiving omniscient access, and all visible information is consistent with what the human could know or observe.
+
+### Later online extension
+
+Once the local social simulation is reliable, extend it to encounters between characters associated with different player accounts. Shared interactions must be server-authoritative and consistent across clients. Owners can influence their own character but cannot command another player's character. Privacy, visibility, consent, and abuse protections must be designed before real-world proximity features are introduced.
