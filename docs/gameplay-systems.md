@@ -400,3 +400,45 @@ Popularity information must respect the existing knowledge and audience model. C
 UEA operational jobs and administrative interfaces are reserved for authenticated developer accounts. Ordinary players encounter the UEA through the game's fiction and consequences, not through privileged enforcement controls. Separate permissions should cover simulation inspection, awareness investigation, popularity-abuse review, account enforcement, and UEA configuration. No single ordinary developer role should automatically imply every administrative capability.
 
 UEA review should be evidence-based and contextual. It can identify patterns such as repeatedly forcing encounters, coercing endorsements, manipulating other characters into praise, or creating artificial engagement loops. It must not treat fame, high engagement, frequent legitimate posting, ordinary promotion, or spending as abuse by themselves. Player-facing consequences should remain consistent with the established awareness and autonomy systems; internal moderation actions should be separately recorded and reviewable.
+
+
+## Contextual emotional state and causal tracking
+
+Emotions are contextual responses to events and interpretations, not isolated global meters. A character may simultaneously experience relief about avoiding an unpleasant shift, guilt about missing work, and anxiety about how their manager might respond. Each emotional response should retain its context and causal origin.
+
+### Emotional records
+
+A significant emotional change should be represented as a structured record containing, as appropriate:
+
+- emotion type and intensity;
+- originating event and timestamp;
+- context or topic, such as employment, family, friendship, or finances;
+- related people, places, objects, or institutions;
+- the character's interpretation or belief about the cause;
+- confidence in that belief and the information available to the character;
+- duration, decay behaviour, and any resolution condition;
+- links to memories or earlier emotional causes.
+
+The character's actual circumstances and their perceived circumstances must remain distinct. A manager may not be angry, but a character who believes they are in trouble can still experience anxiety and act on that belief. The simulation must not grant characters knowledge they have not acquired.
+
+### Event-to-emotion example
+
+If a character skips work, the event does not automatically increase generic stress. Immediate effects may include relief, free time, or reduced pressure. Depending on their reasons and circumstances, it may also create guilt, financial worry, fear of disciplinary action, or concern about letting colleagues down. Later events—such as a manager contacting them, losing pay, receiving a warning, or discovering that no consequence follows—update the relevant emotional records.
+
+Emotional responses may conflict and should not be collapsed into one mood value. Mood can be derived partly from active emotions, but the underlying contextual records remain available to decision-making and memory.
+
+### Influence on behaviour
+
+The decision system should consider relevant emotional records when scoring actions. Anxiety about work may make checking messages less attractive; guilt may motivate an apology; financial worry may increase the value of attending future shifts or seeking another job. These are tendencies, not scripted outcomes. Personality, needs, relationships, beliefs, opportunities, and competing priorities still matter.
+
+Actions and outcomes then create new events, which may reinforce, reduce, resolve, or change the meaning of existing emotions. This creates a feedback loop between experience, interpretation, emotional state, memory, and autonomous action.
+
+### Emotional attribution
+
+Characters should form associations between emotional experiences and their perceived causes, including specific people, places, objects, activities, and institutions. Repeated positive experiences around a person may build an association with comfort or safety; repeated unpleasant experiences at a workplace may create an increasingly negative association with that place.
+
+Associations should be evidence-based, character-specific, and revisable. A single event should not automatically establish a permanent judgement. New experiences can strengthen, weaken, or contradict an existing association.
+
+### Player-facing expression
+
+The player should usually infer emotional context through behaviour, conversation, messages, and voluntary disclosure rather than being shown an omniscient diagnostic panel. The human may explain a feeling inaccurately, incompletely, or only when comfortable. The underlying simulation nevertheless retains enough causal information to make their behaviour coherent and debuggable.
