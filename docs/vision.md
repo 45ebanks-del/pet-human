@@ -263,3 +263,12 @@ The UEA must distinguish legitimate ambition from abuse. Popularity, frequent po
 The product should be architected for multiple device platforms while targeting iPhone as the first commercial launch. Android can serve as the primary day-to-day development and testing platform where available, but iOS compatibility must be checked throughout development rather than treated as a final port. This is a launch-order decision, not a platform-exclusive design.
 
 Keep the simulation core, character data, save format, social rules, and backend contracts platform-independent. Isolate platform-specific capabilities—notifications, authentication, in-app purchases, permissions, and device integration—behind adapters. Rendering quality and performance must scale to a defined range of supported iPhones and be validated on physical iOS hardware before release. Remote device services and external testers can supplement, but not permanently replace, physical-device validation.
+
+
+## 14. Emotions have reasons
+
+A character's emotional state must be meaningful and contextual, not a collection of disconnected values. Stress, guilt, relief, anxiety, confidence, resentment, and other emotions should be associated with the situations, people, places, memories, and beliefs that give rise to them.
+
+The same event can produce conflicting emotions. Skipping work might bring immediate relief while also creating guilt or anxiety about possible consequences. The character's personality, circumstances, interpretation, and existing history determine the balance. The simulation must distinguish what actually happened from what the character believes happened; decisions should use the character's knowledge and beliefs, not omniscient facts.
+
+Emotional causes should persist as traceable history. New events can reinforce, resolve, or reinterpret earlier causes. This gives the character continuity and allows their behaviour to be explained through a chain of experiences, interpretations, emotions, memories, and decisions.
