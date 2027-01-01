@@ -79,3 +79,8 @@ The game should be built with a device-agnostic architecture while prioritising 
 ## Contextual emotions and causal history
 
 Emotional state must retain its context and causes. Characters do not simply have an undifferentiated stress value: they can feel stress about work, guilt about missing a shift, relief at avoiding a difficult situation, and anxiety about possible consequences at the same time. Events, interpretations, beliefs, and outcomes create traceable emotional changes that influence later decisions. See [Simulation architecture](docs/simulation-architecture.md) for the causal model.
+
+
+## Simulation observability and debugging
+
+The project will include developer tools for inspecting why humans make decisions, replaying simulations deterministically, and testing counterfactual alternatives. Immutable decision traces, character inspection, causal graphs, multi-character timelines, and behaviour diagnostics will help identify simulation defects while preserving character autonomy. These tools are developer-only and must never rewrite canonical character history. See [Simulation architecture](docs/simulation-architecture.md) and [Prototype roadmap](docs/prototype-roadmap.md).
