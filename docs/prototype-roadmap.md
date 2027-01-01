@@ -240,3 +240,39 @@ Build emotional state as a traceable consequence of events and character interpr
 - Test varied responses to identical events, belief uncertainty, emotional decay, resolution, and reproducibility across seeded simulations.
 
 **Exit condition:** characters' emotions have identifiable causes and contexts; their actions respond to what they believe and feel; subsequent events update those emotions coherently; developers can trace the causal path behind a decision.
+
+
+## Milestone 14 — Simulation observability, decision replay and counterfactual analysis
+
+**Objective:** Make autonomous character behaviour explainable, reproducible, and experimentally testable without compromising simulation independence or character agency.
+
+Deliverables:
+
+1. **Immutable decision traces**
+   - Capture decision-time state, candidate actions, rejected preconditions, utility breakdowns, relevant memories/relationships/contextual emotions, random state, and selected outcome.
+   - Version trace schemas and preserve the character's knowledge and beliefs as they existed at decision time.
+2. **Character inspector**
+   - Inspect needs, activity, location, emotions and their causes, memories, relationships, affordances, candidate actions, and recent causal history.
+   - Clearly distinguish world truth from character belief and knowledge.
+3. **Deterministic replay**
+   - Restore a checkpoint and reproduce the same event sequence with the same simulation version, inputs, and random state.
+   - Detect and explain the first divergence.
+4. **Counterfactual experiments**
+   - Branch from a checkpoint, change controlled variables, and compare decisions and downstream outcomes against the canonical run.
+   - Keep experimental branches isolated from live character history.
+5. **Causal graph and multi-character timeline**
+   - Trace events through interpretations, emotions, decisions, actions, memories, and relationship changes.
+   - Compare how multiple characters interpret and respond to the same event.
+6. **Behaviour diagnostics**
+   - Flag possible loops, repetitive routines, contradictory beliefs, impossible object states, implausible knowledge, and runaway values for review.
+   - Report evidence without silently rewriting simulation state.
+
+**Acceptance criteria:**
+- A recorded decision can be explained from structured trace data without reconstructing its causes from later state.
+- Replaying a checkpoint under the same version and inputs reproduces the original decisions and outcomes within documented determinism guarantees.
+- A deliberate input or random-state change produces a detectable divergence with a useful explanation.
+- A counterfactual experiment can isolate a variable and compare downstream behaviour without changing canonical history.
+- Developers can inspect why different characters reacted differently to the same shared event.
+- Observability tools do not influence decisions, leak private information to ordinary players, or grant characters knowledge they did not have.
+
+This milestone supports all character-system work and should be introduced alongside the first autonomous decision engine, then expanded as memories, contextual emotions, social interactions, and object affordances mature.
