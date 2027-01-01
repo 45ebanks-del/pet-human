@@ -337,3 +337,60 @@ The current release strategy is iPhone-first, while Android is the primary avail
 UEA administrative functionality is a privileged service boundary, not a player-accessible game feature. Authenticate developer identities separately from ordinary player accounts and enforce role-based, least-privilege permissions on the server. Suggested permission domains are simulation inspection, awareness investigation, popularity-abuse review, account enforcement, and UEA configuration. Sensitive operations require an explicit reason and produce immutable audit records containing actor, permission, target, timestamp, operation, and outcome.
 
 Keep test, staging, and production environments isolated. Developer tools should default to read-only inspection; state-changing operations require explicit permission and confirmation. Never allow a client-side flag, hidden menu, or ordinary account attribute to grant UEA authority. Administrative intervention must not silently rewrite character history: record any approved intervention as a traceable system event, with appropriate access controls. Protect audit records from modification by the account being investigated.
+
+
+## Contextual emotion and causal event model
+
+Emotional state must be represented as a set of contextual, causally grounded responses rather than only a small collection of global scalar values. A global mood summary may be derived for presentation or high-level decision-making, but it must not replace the underlying emotional records.
+
+### Causal chain
+
+1. **Event:** something happens in the world or through a character's action.
+2. **Interpretation:** the character perceives and interprets the event using only available information, beliefs, personality, and memories.
+3. **Emotional response:** one or more emotions are created or modified, each linked to the relevant context and cause.
+4. **Decision:** active emotions influence the utility of possible actions alongside needs, personality, relationships, memories, and opportunities.
+5. **Action and outcome:** the character acts, or chooses not to act; the result emits further events.
+6. **Update:** later evidence can reinforce, diminish, resolve, or reinterpret previous emotional causes.
+
+This is a causal feedback loop, not a fixed scripted sequence. Different characters can interpret the same event differently and experience multiple, even conflicting, emotions.
+
+### Suggested emotional-cause record
+
+An emotional record should support fields equivalent to:
+
+- stable record identifier;
+- emotion type, intensity, and optional valence/arousal representation;
+- originating event identifier and creation time;
+- context/topic identifier;
+- related entity identifiers (people, places, objects, organisations, activities);
+- character interpretation or belief;
+- confidence in the belief and provenance of the information;
+- duration, decay model, and resolution state;
+- links to associated episodic memories and later events.
+
+Use structured, versioned data models. Avoid embedding mutable prose as the only source of truth. Natural-language explanations can be generated for debugging or presentation from structured records, but must not become authoritative state.
+
+### Actual state, perception, and belief
+
+Keep world facts separate from what each character has observed, been told, inferred, or believes. A character may be anxious about a manager's reaction without knowing the manager's actual opinion. Decisions must be based on the character's knowledge and beliefs, with uncertainty represented explicitly. Information provenance should be retained so that gossip, inference, direct observation, and reliable communication are not treated as equivalent.
+
+### Example: missing a work shift
+
+A missed-work-shift event can create different emotional records according to context. A character escaping a hostile workplace may feel relief; another who depends on the income may feel immediate financial anxiety; another may feel guilt about colleagues covering the shift. These emotions can coexist. Subsequent events—manager contact, a warning, lost pay, reassurance, or no consequence—update only the relevant causes and beliefs. The event itself must not map to a hard-coded universal stress increase.
+
+### Decision integration and lifecycle
+
+Action utility should query emotional records relevant to the candidate action and its context. Emotional influence should be bounded, explainable, and subject to decay or resolution rules. Avoid double-counting the same underlying cause through multiple derived mood variables. A resolution event should not erase history: it may reduce an active emotion while preserving the memory and causal record.
+
+Add causal traces to the simulation observer. For each decision, developers should be able to inspect which emotional records influenced the action score, their originating events, relevant beliefs, and any competing emotional effects. This is essential for diagnosing apparently irrational behaviour and distinguishing simulation bugs from plausible character choices.
+
+### Testing requirements
+
+- The same event can produce different emotional responses for different characters.
+- Multiple conflicting emotions can coexist without being flattened into one value.
+- A character acts on their own beliefs, not hidden world facts.
+- Later evidence can resolve or revise an emotional response without deleting its history.
+- Emotional records decay or persist according to explicit rules.
+- Contextually relevant emotions influence action selection, while irrelevant emotions do not dominate unrelated decisions.
+- Causal traces explain how events and emotional records affected a selected action.
+- Replaying a seeded scenario produces reproducible causal histories.
