@@ -394,3 +394,68 @@ Add causal traces to the simulation observer. For each decision, developers shou
 - Contextually relevant emotions influence action selection, while irrelevant emotions do not dominate unrelated decisions.
 - Causal traces explain how events and emotional records affected a selected action.
 - Replaying a seeded scenario produces reproducible causal histories.
+
+
+## Simulation observability, decision replay and counterfactual analysis
+
+A dedicated developer observability layer is required to understand and improve emergent behaviour. It must inspect the authoritative simulation without becoming part of its decision-making logic. The observability system is a development tool, not an omniscient player-facing interface.
+
+### Immutable decision traces
+
+Every meaningful autonomous decision should produce an immutable, versioned trace containing:
+
+- decision ID, timestamp, simulation version, character ID, and random seed or deterministic random-stream position;
+- the relevant input-state snapshot or stable references to a reproducible snapshot;
+- candidate actions considered and any actions rejected by preconditions;
+- utility components and weights for each candidate;
+- relevant needs, preferences, personality factors, memories, relationships, contextual emotions, beliefs, environmental affordances, and active events;
+- the selected action, resulting event, and any subsequent state changes.
+
+The trace must preserve what the character knew or believed at decision time, rather than silently substituting later world knowledge. It should explain which factors influenced an outcome and which plausible alternatives were considered. Store structured data as the source of truth; human-readable explanations are derived views.
+
+Traces should be immutable so later state changes cannot rewrite the explanation of an earlier decision. Retention and sampling can be configurable for scale, but development and test runs should be able to capture complete traces.
+
+### Character inspector
+
+A developer should be able to select a character and inspect a time-specific view of:
+
+- current needs, activity, location, plans, and emotional state;
+- active contextual emotions, their causes, beliefs, and related people or places;
+- memories and relationships relevant to recent decisions;
+- available object affordances and environmental constraints;
+- candidate actions, utility breakdowns, selected action, and decision explanation;
+- recent events and causal links between events, interpretations, emotions, memories, and actions.
+
+The inspector must distinguish authoritative world facts from the character's knowledge, assumptions, and beliefs. It should expose provenance and timestamps so apparent contradictions can be understood rather than hidden.
+
+### Deterministic replay
+
+A developer should be able to replay a simulation from a recorded checkpoint using the same simulation version, inputs, event ordering, and random state. Replay should reproduce the same decisions and outcomes within the determinism guarantees of that version.
+
+A replay should identify the first divergence if results differ, including changes to input state, event ordering, random state, code/version, or external dependencies. Replay must run in an isolated development context and must never mutate a live character's authoritative history.
+
+### Counterfactual experiments
+
+The tooling should support controlled experiments that branch from a checkpoint and change one or more explicitly recorded variables. Examples include removing a particular work-related anxiety, changing a relationship value, making an object unavailable, or withholding a piece of information.
+
+The system can then compare candidate scores, selected actions, event sequences, and downstream effects between the original and altered runs. Counterfactual results are experimental alternatives, not events that happened in the character's canonical history. Each branch records its changed assumptions and experiment identifier.
+
+### Causal graph and multi-character timelines
+
+Provide a navigable causal view linking:
+
+Event → Character interpretation/belief → Emotional response → Decision → Action/outcome → Memory and relationship updates.
+
+The graph should support links across characters and shared events. A multi-character timeline should make it possible to compare how different people witnessed, learned about, and interpreted the same event, and how those differences led to distinct emotional responses and actions.
+
+### Behaviour diagnostics
+
+Automated diagnostics should identify suspicious or low-quality patterns for developer review, including repetitive routines, decision loops, contradictory beliefs, unresolved emotional states that persist unexpectedly, impossible object contention, implausible knowledge, and runaway or oscillating values.
+
+Diagnostics should report evidence and affected traces rather than silently correcting character behaviour. Thresholds must be configurable and tested to avoid treating unusual but valid personalities as defects.
+
+### Isolation, privacy and testability
+
+Observability access is restricted to authorised developer roles and follows the UEA governance model. Access to private character data and live inspection must be least-privilege, logged, and separated from ordinary player features. Test and staging environments should be the default for replay and counterfactual work.
+
+Required tests include trace completeness and immutability, deterministic replay, first-divergence reporting, counterfactual branch isolation, causal-link integrity, multi-character perspective separation, and diagnostic false-positive handling. The observability layer must not change simulation outcomes or grant characters information they did not possess.
