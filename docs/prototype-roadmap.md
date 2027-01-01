@@ -223,3 +223,20 @@ Implement the real administrative layer behind the fictional User Enforcement Ag
 - Test permission boundaries, denied access, audit completeness, and the distinction between legitimate popularity growth and exploitative manipulation.
 
 **Exit condition:** only authorised developer roles can access UEA operational functions; every privileged action is attributable and auditable; live character state cannot be silently altered.
+
+
+## Milestone 13 — Contextual emotions and causal tracking
+
+Build emotional state as a traceable consequence of events and character interpretation, then connect it to autonomous decision-making.
+
+- Define versioned emotional-cause records with emotion type, intensity, context, originating event, related entities, character belief, confidence/provenance, duration, decay, and resolution.
+- Separate objective world events from each character's observations, interpretations, and beliefs.
+- Support multiple simultaneous and conflicting emotions arising from the same event.
+- Implement event-driven creation, reinforcement, reduction, resolution, and reinterpretation of emotional records.
+- Connect contextually relevant emotions to action utility without double-counting derived mood values.
+- Add emotional attribution to people, places, objects, activities, and institutions.
+- Preserve resolved causes in episodic history so that later memories and conversations can refer to them.
+- Extend the observer/debug tools to trace a decision back through emotional influences, beliefs, memories, and originating events.
+- Test varied responses to identical events, belief uncertainty, emotional decay, resolution, and reproducibility across seeded simulations.
+
+**Exit condition:** characters' emotions have identifiable causes and contexts; their actions respond to what they believe and feel; subsequent events update those emotions coherently; developers can trace the causal path behind a decision.
