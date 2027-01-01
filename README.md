@@ -74,3 +74,8 @@ Developer access should be least-privilege and auditable. Simulation inspection,
 ## Cross-platform development and launch strategy
 
 The game should be built with a device-agnostic architecture while prioritising an iPhone launch. Android is the primary available development and everyday testing device; iOS compatibility must be validated continuously rather than postponed until release. Keep simulation, save data, social services, and gameplay rules platform-independent, with platform adapters for notifications, authentication, purchases, and device-specific presentation. Unreal Engine remains a candidate subject to real-device performance validation. The iPhone-first launch is a release priority, not a reason to make the underlying game iOS-only.
+
+
+## Contextual emotions and causal history
+
+Emotional state must retain its context and causes. Characters do not simply have an undifferentiated stress value: they can feel stress about work, guilt about missing a shift, relief at avoiding a difficult situation, and anxiety about possible consequences at the same time. Events, interpretations, beliefs, and outcomes create traceable emotional changes that influence later decisions. See [Simulation architecture](docs/simulation-architecture.md) for the causal model.
