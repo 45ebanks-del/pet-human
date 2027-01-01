@@ -442,3 +442,16 @@ Associations should be evidence-based, character-specific, and revisable. A sing
 ### Player-facing expression
 
 The player should usually infer emotional context through behaviour, conversation, messages, and voluntary disclosure rather than being shown an omniscient diagnostic panel. The human may explain a feeling inaccurately, incompletely, or only when comfortable. The underlying simulation nevertheless retains enough causal information to make their behaviour coherent and debuggable.
+
+
+## Developer simulation observability
+
+The simulation needs a dedicated observability layer so developers can understand why autonomous humans behave as they do. This is not a player-facing control panel and must not turn character behaviour into a set of manually managed meters.
+
+Decision traces should record the relevant context at the moment a human chooses an action: candidate actions, utility contributions, needs, preferences, memories, relationships, contextual emotions, beliefs, available affordances, random state, and the selected outcome. This allows a developer to distinguish a coherent but unexpected decision from a genuine simulation defect.
+
+A character inspector should expose the human's current state and recent causal history. A replay tool should reproduce decisions from a checkpoint using the same simulation version and random state. Counterfactual experiments should allow developers to change a controlled variable—such as removing a particular emotional cause—and compare the resulting behaviour with the original run. Experimental branches must never rewrite canonical character history.
+
+A causal graph should connect events, interpretations, emotions, decisions, actions, and memories. Multi-character timelines should reveal how different humans interpreted the same event based on their own knowledge and relationships. Automated diagnostics can flag repetitive routines, decision loops, contradictory beliefs, impossible object states, and runaway values for review.
+
+The purpose is to improve believable autonomy, not to force every character into predictable behaviour. Unusual decisions may be valid expressions of personality; tools should expose evidence and causal reasoning rather than automatically correcting behaviour.
